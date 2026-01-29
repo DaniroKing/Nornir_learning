@@ -1,0 +1,4 @@
+nornir
+nornir-napalm
+nornir-utils
+napalm

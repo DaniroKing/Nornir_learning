@@ -1,0 +1,4 @@
+paramiko>=2.9.0
+netmiko>=4.1.0
+scrapli[asyncssh]>=2022.1.0
+textfsm>=1.1.2
